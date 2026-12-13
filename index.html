@@ -173,6 +173,7 @@ nav{
 }
 
 .hero p{
+  word-break:keep-all;
   font-size:18px;
   line-height:1.8;
   color:#d9eee7;
@@ -326,8 +327,14 @@ section{
 
 .cards{
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:repeat(3,1fr);
   gap:24px
+}
+
+@media(max-width:1000px){
+  .cards{
+    grid-template-columns:1fr 1fr
+  }
 }
 
 .card{
@@ -341,11 +348,14 @@ section{
 }
 
 .card h3{
-  font-size:30px;
+  word-break:keep-all;
+  font-size:24px;
   margin:4px 0 12px
 }
 
 .card p{
+  word-break:keep-all;
+  padding-right:70px;
   line-height:1.7;
   color:#52655f;
   max-width:430px
@@ -357,9 +367,9 @@ section{
 
 .nut{
   position:absolute;
-  right:28px;
-  bottom:20px;
-  font-size:110px;
+  right:24px;
+  bottom:18px;
+  font-size:80px;
   filter:drop-shadow(0 10px 14px rgba(0,0,0,.12))
 }
 
@@ -369,10 +379,16 @@ section{
 
 .building-icon{
   position:absolute;
-  right:25px;
-  bottom:10px;
-  font-size:100px
+  right:22px;
+  bottom:12px;
+  font-size:76px;
+  filter:drop-shadow(0 10px 14px rgba(0,0,0,.12))
 }
+
+.card .kicker{word-break:keep-all;line-height:1.6}
+.card.blue{background:linear-gradient(135deg,#eef6ff,#fff)}
+.card.warm{background:linear-gradient(135deg,#fff6ec,#fff)}
+.card.film{background:linear-gradient(135deg,#f3f0ff,#fff)}
 
 .quote{
   padding:55px 0;
@@ -645,14 +661,14 @@ footer{
         <p>
           카드, 멤버십, 지역, 온라인 등
           다양한 혜택을 한곳에서 찾고 정리할 수 있도록
-          준비하고 있는 생활 혜택 서비스입니다.
+          만들고 있는 생활 혜택 서비스입니다.
         </p>
 
         <span
           class="btn"
           style="margin-top:12px"
         >
-          출시 준비 중
+          제작 중
         </span>
 
         <div class="nut">
@@ -674,14 +690,14 @@ footer{
         <p>
           건물의 점검 일정과 시설 정보를
           보다 편리하게 관리할 수 있는
-          스마트 시설관리 서비스를 준비하고 있습니다.
+          스마트 시설관리 서비스를 만들고 있습니다.
         </p>
 
         <span
           class="btn"
           style="margin-top:12px"
         >
-          서비스 준비 중
+          제작 중
         </span>
 
         <div class="building-icon">
@@ -689,6 +705,122 @@ footer{
         </div>
 
       </article>
+
+      <article class="card warm">
+
+        <div class="kicker">
+          FREIGHT · 화물운송 정산
+        </div>
+
+        <h3>
+          오더와 정산을 한눈에.
+        </h3>
+
+        <p>
+          카톡·밴드 화물 단체방 운영자를 위해 오더, 수수료, 세금계산서, 입금 확인을 한곳에서 관리하는 서비스를 만들고 있습니다.
+        </p>
+
+        <span
+          class="btn"
+          style="margin-top:12px"
+        >
+          제작 중
+        </span>
+
+        <div class="building-icon">
+          🚚
+        </div>
+
+      </article>
+
+      <article class="card blue">
+
+        <div class="kicker">
+          HOSPITAL CRM · 병원 CRM
+        </div>
+
+        <h3>
+          병원에 꼭 맞는 고객관리.
+        </h3>
+
+        <p>
+          병원의 환자 관리와 소통을 돕는 맞춤형 CRM 시스템을 제작합니다.
+        </p>
+
+        <span
+          class="btn"
+          style="margin-top:12px"
+        >
+          제작 중
+        </span>
+
+        <div class="building-icon">
+          🏥
+        </div>
+
+      </article>
+
+      <article class="card">
+
+        <div class="kicker">
+          DOCTOR SEMINAR · 닥터세미나
+        </div>
+
+        <h3>
+          의료인을 위한 배움의 자리.
+        </h3>
+
+        <p>
+          의사를 위한 세미나와 라이브서저리 워크숍 등 메디컬 교육 행사를 기획하고 운영하는 브랜드입니다.
+        </p>
+
+        <span
+          class="btn"
+          style="margin-top:12px"
+        >
+          제작 중
+        </span>
+
+        <div class="building-icon">
+          🩺
+        </div>
+
+      </article>
+
+      <article class="card film">
+
+        <div class="kicker">
+          MANPASIKJEOK · 만파식적
+        </div>
+
+        <h3>
+          신라의 전설을 영화와 동화책으로.
+        </h3>
+
+        <p>
+          경주 감은사와 문무대왕암을 배경으로 한 신라 전설 이야기를 동화책으로 먼저 선보이고, 영화로도 만들고 있습니다.
+        </p>
+
+        <span
+          class="btn"
+          style="margin-top:12px"
+        >
+          동화책 곧 출간
+        </span>
+        <br>
+        <span
+          class="btn"
+          style="margin-top:8px;background:white;color:var(--deep);border:1px solid var(--deep)"
+        >
+          영화 제작 중
+        </span>
+
+        <div class="building-icon">
+          🎬
+        </div>
+
+      </article>
+
 
     </div>
   </div>
